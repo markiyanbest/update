@@ -1,6 +1,28 @@
-  "native_agent_url": "https://raw.githubusercontent.com/markiyanbest/update/main/agent.dll",
-  "native_agent_sha256": "5a3206699d0eedf91cc888c8869c0533512a45b68b8599368a92e5e771353b36",
-  "native_host_relay_url": "https://raw.githubusercontent.com/markiyanbest/update/main/host_relay.dll",
-  "native_host_relay_sha256": "2f2bd0489f8ac53e177e91b3adb0247a3fff849b136ba5ef9545c8c45d735ea7",
-  "native_loader_url": "https://raw.githubusercontent.com/markiyanbest/update/main/loader.exe",
-  "native_loader_sha256": "efe8655e3cb1781ceeece0590821248dcd6c17aeb003365880bce06195cc1ca9"
+{
+    "version":  883,
+    "launcher_url":  "https://github.com/markiyanbest/update/releases/download/v883/Launcher.exe",
+    "mod_url":  "https://raw.githubusercontent.com/markiyanbest/update/main/RenderOptimizer.jar",
+    "mod_name":  "renderoptimizer.jar",
+    "agent_url":  "https://raw.githubusercontent.com/markiyanbest/update/main/RenderOptimizer.jar",
+    "agent_sha256":  "07D144024CC56CC5D064F4B6EEB42593B7CDBB9324659B48E930D6906E037A1E",
+    "revoked_nicks":  [
+
+                      ],
+    "revoked_hwids":  [
+
+                      ],
+    "allowed_hwids":  [
+
+                      ],
+    "killswitch":  false,
+    "manifest_schema":  1,
+    "launcher_sha256":  "06932EC0F9D84DC1176F5DEAF68CDCE486BE2A4C24D5CE12677E8236F81AA79F",
+    "signed_payload":  "eyJhZ2VudF9zaGEyNTYiOiIwN0QxNDQwMjRDQzU2Q0M1RDA2NEY0QjZFRUI0MjU5M0I3Q0RCQjkzMjQ2NTlCNDhFOTMwRDY5MDZFMDM3QTFFIiwiYWdlbnRfdXJsIjoiaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL21hcmtpeWFuYmVzdC91cGRhdGUvbWFpbi9SZW5kZXJPcHRpbWl6ZXIuamFyIiwiYWxsb3dlZF9od2lkcyI6W10sImtpbGxzd2l0Y2giOmZhbHNlLCJsYXVuY2hlcl9zaGEyNTYiOiIwNjkzMkVDMEY5RDg0REMxMTc2RjVERUFGNjhDRENFNDg2QkUyQTRDMjRENUNFMTI2NzdFODIzNkY4MUFBNzlGIiwibGF1bmNoZXJfdXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL21hcmtpeWFuYmVzdC91cGRhdGUvcmVsZWFzZXMvZG93bmxvYWQvdjg4My9MYXVuY2hlci5leGUiLCJtYW5pZmVzdF9zY2hlbWEiOjEsIm1vZF9uYW1lIjoicmVuZGVyb3B0aW1pemVyLmphciIsIm1vZF91cmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vbWFya2l5YW5iZXN0L3VwZGF0ZS9tYWluL1JlbmRlck9wdGltaXplci5qYXIiLCJyZXZva2VkX2h3aWRzIjpbXSwicmV2b2tlZF9uaWNrcyI6W10sInZlcnNpb24iOjg4M30=",
+    "signature":  "WW/olGWLTacgGUfaxjXYebvklsZAjBDPSwvpHl+rZk7m3f2XH82wjuSGQ0hS06EkSeTv40yCt0oyBAFf1SLJh/Fx19/wRzwbyL3DhE6hrGv+5jACjA+uE/j/O6wzSVJdy4X3MZVhjroqswkYGdYkjiTjnDk3i8SpvoBAsGyqkOzIcaRFdbgC+steHUMvUDp50q+GunMHNFxX8CUf0ShbGrDQCyPm816WBfzTTezqCsULk8bktIdRJ286PvGp98xlkLxuH5m1HMcKad8EIZy3CVcoqSBICBOh0v0MW+aEZHK+3+vDona5TwVsCsOuPMVN5Qeyvi0fv2xnQMCtrbx2Uzy4EXPyLTEakcIjTIA2qY4m0yIrT1D6Ut3P5SLsWjcEqLKmGYUDythFADWagDUZnQnONC8Mu+zsExCj0jlppNgNllaDNZ4LGeaSHcdIDJXXX4Q3+f0u9BeJ0NU9P/XZrinoNVtxenXdZHVs+T/+Ku7XFZL5TSa4la9LJiLjCB16",
+    "native_agent_url":  "https://raw.githubusercontent.com/markiyanbest/update/main/agent.dll",
+    "native_agent_sha256":  "8231f0b83148542093c5e169e2bbf47e0959887f5490b5dfb0c67acc82ce3486",
+    "native_host_relay_url":  "https://raw.githubusercontent.com/markiyanbest/update/main/host_relay.dll",
+    "native_host_relay_sha256":  "7683f3a30dd80b4ddc4eaa73a3b5847eb1cbc185326cc6bf12e49182fc08f5b9",
+    "native_loader_url":  "https://raw.githubusercontent.com/markiyanbest/update/main/loader.exe",
+    "native_loader_sha256":  "efe8655e3cb1781ceeece0590821248dcd6c17aeb003365880bce06195cc1ca9"
+}
